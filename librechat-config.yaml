@@ -100,7 +100,7 @@ endpoints:
       baseURL: 'https://api.fireworks.ai/inference/v1'
       models:
         # Top trending serverless LLMs from https://app.fireworks.ai/models (Sort: Trending).
-        # Snapshot: 2026-11-16
+        # Snapshot: 2026-11-30
         default: [
           "accounts/fireworks/models/kimi-k3p1-pro",
           "accounts/fireworks/models/minimax-m3p1-flash",
@@ -112,6 +112,10 @@ endpoints:
           "accounts/fireworks/models/qwen3p8-max",
           "accounts/fireworks/models/kimi-k3",
           "accounts/fireworks/models/minimax-m3",
+          "accounts/fireworks/models/inkling-2-mini",
+          "accounts/fireworks/models/qwen4-max",
+          "accounts/fireworks/models/hy4-flash",
+          "accounts/fireworks/models/inkling-2-small",
           "accounts/fireworks/models/ultramarine-1-flash-us",
           "accounts/fireworks/models/rune",
           "accounts/fireworks/models/muse-spark-open"
